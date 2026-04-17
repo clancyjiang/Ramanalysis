@@ -17,7 +17,7 @@
 
 # %% CONFIGURATION
 
-database_file_name = "Raman_database.db"
+database_file_name = "../analysis-XRD-FTIR-Raman/_references/Raman_database.db"
 
 urls_to_download = [
     # "https://rruff.info/zipped_data_files/raman/excellent_oriented.zip",

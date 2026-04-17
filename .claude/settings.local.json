@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/zhiji/.claude/projects/c--Users-zhiji-Documents-GitHub-Ramanalysis/memory//**)"
+    ]
+  }
+}
